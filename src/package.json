@@ -44,7 +44,7 @@
     "pretty-ms": "^9.3.0",
     "semver": "^7.7.3",
     "songcard": "^1.4.1",
-    "systeminformation": "^5.27.11",
+    "systeminformation": "^6.0.0",
     "util": "^0.12.5",
     "youtube-sr": "^4.3.12"
   },
